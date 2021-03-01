@@ -39,3 +39,4 @@ Here is an example of a form submit action:
                 ]
 ```
 
+In urlParams and body fields, $scope is the state of the component, it accepts a js expression as it uses eval internally. You can use $context as well, the state of the page.
