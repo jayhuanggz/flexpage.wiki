@@ -1,4 +1,4 @@
-FlexPage is a front end framework for building a low code admin application. It is written in VUe, Vuex, ElementUI and webpack, though it should be easy to convert to React. In flexpage, a page can be defined by JSON schema, with components, interactions, datasources, no extra code is needed. 
+FlexPage is a front end framework for building low code admin applications. It is written in VUe, Vuex, ElementUI and webpack, though it should be easy to convert to React. In FlexPage, a page can be defined by JSON schema, with components, interactions, datasources, no extra code is needed. 
 
 FlexPage is not another JSON schema based form renderer, it is framework to build low code or no code admin applications. It does not only deal with forms, it provides state binding, datasources, data transformers, and more, to support writing fully functional pages with JSON. 
 
