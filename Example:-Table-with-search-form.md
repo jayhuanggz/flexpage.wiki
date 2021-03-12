@@ -1,4 +1,6 @@
-A table with a search form can be achieved by having a form component and a table component, binding the "submittedModel" of form and the "filter" property of table. The "submittedModel" property of form is the changed when the user clicks the form button with submit action, and the "filter" property of table will trigger data refresh on change. 
+Suppose you have a search form and a table, the data of table is loaded by an ajax request with on the search criteria. When you submit the search form, it sends an ajax with the inputs on the form.
+
+This can be achieved by having a form component and a table component, binding the "submittedModel" of form and the "filter" property of table. The "submittedModel" property of form is the changed when the user clicks the form button with submit action, and the "filter" property of table will trigger data refresh on change. 
 
 Here is the json:
 
