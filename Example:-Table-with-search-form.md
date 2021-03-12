@@ -1,4 +1,4 @@
-Suppose you have a search form and a table, the data of table is loaded by an ajax request with on the search criteria. When you submit the search form, it sends an ajax with the inputs on the form.
+Suppose you have a search form and a table, the data of table is loaded with a http request. When you submit the search form, the table is reloaded using the input data of the form as search parameters.
 
 This can be achieved by having a form component and a table component, binding the "submittedModel" of form and the "filter" property of table. The "submittedModel" property of form is the changed when the user clicks the form button with submit action, and the "filter" property of table will trigger data refresh on change. 
 
